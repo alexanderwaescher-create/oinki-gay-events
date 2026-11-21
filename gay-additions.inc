@@ -595,3 +595,138 @@ LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
 DESCRIPTION:Einlass 15:00-17:00\; Partyende 22:00. Quelle: https://www.mlc-munich.de/web/venue/underground/
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20261203-mlc-mlc-clubabend-im-diversity@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261203T200000
+SUMMARY:🏠 MUC · MLC Clubabend im diversity
+LOCATION:diversity Café\, Blumenstraße 11\, München\, Deutschland
+DESCRIPTION:MLC Clubabend\, Gäste willkommen. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-mlc-bondage-sm-spank-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261204T210000
+SUMMARY:🏠 MUC · Bondage\, SM & Spank @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-mlc-sneakers-sports-scally-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261205T210000
+SUMMARY:🏠 MUC · Sneakers\, Sports & Scally @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206-mlc-naked-afternoon-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261206T150000
+SUMMARY:🏠 MUC · Naked Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15–17 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-mlc-mixed-fetish-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261211T210000
+SUMMARY:🏠 MUC · Mixed Fetish @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-mlc-full-hardcore-gear-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261212T210000
+SUMMARY:🏠 MUC · Full Hardcore Gear @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-mlc-rubber-neoprene-pvc-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261218T210000
+SUMMARY:🏠 MUC · Rubber\, Neoprene & PVC @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-mlc-nike-adidas-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261219T210000
+SUMMARY:🏠 MUC · Nike & Adidas @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-mlc-naked-afternoon-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+SUMMARY:🏠 MUC · Naked Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15–17 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-mlc-mixed-fetish-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261226T210000
+SUMMARY:🏠 MUC · Mixed Fetish @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-mlc-naked-underwear-afternoon-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+SUMMARY:🏠 MUC · Naked & Underwear Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15–17 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-mlc-new-year-fetish-party-underground@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+SUMMARY:🏠 MUC · New Year Fetish Party @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21–23 Uhr\; zusätzlicher Einlass 01–02 Uhr. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-sub-theke-subwoofer@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261205T200000
+SUMMARY:🍸 MUC · Sub-Theke · SubWoofer
+LOCATION:Sub\, Müllerstraße 14\, München\, Deutschland
+DESCRIPTION:Thekendienst. Quelle: https://www.gayout.com/europe/germany/munich/events?when=2026-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-sub-theke-tank-tops@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261212T200000
+SUMMARY:🍸 MUC · Sub-Theke · Tank TOPS
+LOCATION:Sub\, Müllerstraße 14\, München\, Deutschland
+DESCRIPTION:Thekendienst. Quelle: https://www.gayout.com/europe/germany/munich/events?when=2026-12
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-sub-theke-positive-theke@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261218T190000
+SUMMARY:🍸 MUC · Sub-Theke · Positive Theke
+LOCATION:Sub\, Müllerstraße 14\, München\, Deutschland
+DESCRIPTION:Thekendienst. Quelle: https://www.gayout.com/europe/germany/munich/events?when=2026-12
+STATUS:CONFIRMED
+END:VEVENT
