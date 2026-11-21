@@ -730,3 +730,138 @@ LOCATION:Sub\, Müllerstraße 14\, München\, Deutschland
 DESCRIPTION:Thekendienst. Quelle: https://www.gayout.com/europe/germany/munich/events?when=2026-12
 STATUS:CONFIRMED
 END:VEVENT
+BEGIN:VEVENT
+UID:20261204-mlc-bondage-sm-spank@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261204T210000
+SUMMARY:🏠 MUC · Bondage\, SM & Spank @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00\; Fetisch-Dresscode. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-mlc-sneakers-sports-scally@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261205T210000
+SUMMARY:🏠 MUC · Sneakers\, Sports & Scally @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00\; Sportswear-Dresscode. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206-mlc-naked-afternoon@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261206T150000
+SUMMARY:🏠 MUC · Naked Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15:00-17:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210-mlc-isarbiker-stammtisch@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261210T200000
+SUMMARY:🏠 MUC · IsarBiker Stammtisch
+LOCATION:Zunfthaus\, Thalkirchner Straße 76\, München\, Deutschland
+DESCRIPTION:Stammtisch der schwulen Motorradfahrer. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-mlc-mixed-fetish@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261211T210000
+SUMMARY:🏠 MUC · Mixed Fetish @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-mlc-gear-walk-tollwood@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261212T150000
+SUMMARY:🏠 MUC · Gear Walk @ Tollwood
+LOCATION:Wintertollwood\, Theresienwiese\, München\, Deutschland
+DESCRIPTION:15:00-17:00\; Treffpunkt beim Veranstalter prüfen. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212-mlc-full-hardcore-gear@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261212T210000
+SUMMARY:🏠 MUC · Full Hardcore Gear @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213-mlc-mlc-weihnachtsfeier@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261213T150000
+SUMMARY:🏠 MUC · MLC Weihnachtsfeier
+LOCATION:Augustiner-Keller\, Arnulfstraße 52\, München\, Deutschland
+DESCRIPTION:Weihnachtsfeier\; Anmeldung erforderlich. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218-mlc-rubber-neoprene-pvc@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261218T210000
+SUMMARY:🏠 MUC · Rubber\, Neoprene & PVC @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-mlc-nike-adidas@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261219T210000
+SUMMARY:🏠 MUC · Nike & Adidas @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-mlc-naked-afternoon@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261220T150000
+SUMMARY:🏠 MUC · Naked Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15:00-17:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226-mlc-mixed-fetish@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261226T210000
+SUMMARY:🏠 MUC · Mixed Fetish @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 21:00-23:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227-mlc-naked-underwear-afternoon@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261227T150000
+SUMMARY:🏠 MUC · Naked & Underwear Afternoon @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Einlass 15:00-17:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-mlc-mlc-bowling@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261229T190000
+SUMMARY:🏠 MUC · MLC Bowling
+LOCATION:Isar Bowling\, Martin-Luther-Straße 22\, München\, Deutschland
+DESCRIPTION:19:00-22:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-mlc-new-year-fetish-party@oinki-gay-events
+DTSTAMP:20261121T201800Z
+DTSTART;TZID=Europe/Berlin:20261231T210000
+SUMMARY:🏠 MUC · New Year Fetish Party @ UnderGround
+LOCATION:UnderGround\, Machtlfinger Straße 29\, München\, Deutschland
+DESCRIPTION:Silvesterparty\; Einlass 21:00-23:00 und 01:00-02:00. Quelle: https://www.mlc-munich.de/web/veranstaltungen/monat/2026-12/
+STATUS:CONFIRMED
+END:VEVENT
