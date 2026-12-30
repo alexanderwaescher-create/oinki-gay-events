@@ -12,6 +12,10 @@ on:
       - '.github/workflows/deploy-cloudflare.yml'
   workflow_dispatch:
 
+concurrency:
+  group: oinki-gay-events-production
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
@@ -22,12 +26,41 @@ jobs:
       - name: Prepare combined Pages calendar
         run: |
           mkdir -p dist
-          awk '!/^END:VCALENDAR\r?$/' gay-events.ics > dist/gay-events.ics
-          cat gay-additions.inc >> dist/gay-events.ics
-          cat gay-cruises.inc >> dist/gay-events.ics
-          cat gay-wiesn.inc >> dist/gay-events.ics
-          printf 'END:VCALENDAR\r\n' >> dist/gay-events.ics
-          echo "Published VEVENT count: $(grep -c '^BEGIN:VEVENT' dist/gay-events.ics)"
+          python3 - <<'PY'
+          from pathlib import Path
+          from collections import Counter
+          sources = ('gay-events.ics', 'gay-additions.inc', 'gay-cruises.inc', 'gay-wiesn.inc')
+          lines = []
+          for name in sources:
+              for line in Path(name).read_text(encoding='utf-8').splitlines():
+                  if line == 'END:VCALENDAR':
+                      continue
+                  if line.startswith((' ', '\t')):
+                      if not lines:
+                          raise ValueError(f'Unexpected continuation in {name}')
+                      lines[-1] += line[1:]
+                  elif line:
+                      lines.append(line)
+          lines.append('END:VCALENDAR')
+          assert lines[0] == 'BEGIN:VCALENDAR' and lines.count('BEGIN:VCALENDAR') == 1
+          assert lines.count('BEGIN:VEVENT') == lines.count('END:VEVENT')
+          uids = [line[4:] for line in lines if line.startswith('UID:')]
+          assert len(uids) == lines.count('BEGIN:VEVENT')
+          assert not any(n > 1 for n in Counter(uids).values()), 'Duplicate UID'
+          def fold(line):
+              chunks = []
+              part = ''
+              for ch in line:
+                  if len((part + ch).encode('utf-8')) > 75:
+                      chunks.append(part)
+                      part = ' '
+                  part += ch
+              chunks.append(part)
+              return '\r\n'.join(chunks)
+          Path('dist/gay-events.ics').write_bytes(('\r\n'.join(map(fold, lines)) + '\r\n').encode('utf-8'))
+          print(f'Published VEVENT count: {len(uids)}')
+          print(f'Berlin VEVENT count: {sum(" BER · " in line and line.startswith("SUMMARY:") for line in lines)}')
+          PY
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v3
